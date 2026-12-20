@@ -6,6 +6,7 @@
 **Status:** *Deployed* dan dapat diakses  
 **Platform *Deployment*:** Railway  
 **Model:** `RandomForestRegressor`
+**Link Model:** `(https://drive.google.com/file/d/1nkuXyH-QtmCJKl4QnktwE39Xp5mecWfd/view?usp=drive_link)`
 
 ---
 
